@@ -1,0 +1,53 @@
+/* Write your CSS here */
+.competingTeamLogo {
+  height: 150px;
+  width: 200px;
+}
+.latest-matche-di {
+  background-color: #1e293b;
+  background-size: cover;
+  height: 400px;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  padding: 10px;
+}
+.c-name {
+  color: #ffffff;
+  font-size: 25px;
+  font-family: 'Bree Serif';
+  font-weight: 600;
+  text-align: center;
+}
+.date {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Bree Serif';
+  font-weight: 400;
+  text-align: center;
+}
+.venue {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Bree Serif';
+  font-weight: 400;
+  text-align: center;
+}
+.result {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Bree Serif';
+
+  text-align: center;
+}
+.result1 {
+  color: #ffffff;
+  font-size: 23px;
+  font-family: 'Bree Serif';
+  font-weight: 400;
+  text-align: center;
+}

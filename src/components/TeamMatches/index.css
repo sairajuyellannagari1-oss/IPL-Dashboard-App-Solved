@@ -1,0 +1,115 @@
+/* Write your CSS here */
+.orange-army {
+  background-color: #f26d22;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dc-bg {
+  background-color: #13418b;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.mi-bg {
+  background-color: #13418b;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.rr-bg {
+  background-color: #da237b;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.csk-bg {
+  background-color: #f26d22;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.kxp-bg {
+  background-color: #a4261d;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.kkr-bg {
+  background-color: #4f5db0;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.rcb-bg {
+  background-color: #b93422;
+  background-size: cover;
+  height: 150vh;
+  width: 100vw;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cards {
+  height: 55vh;
+  width: 1000px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  overflow-y: scroll;
+}
+.team-banner {
+  border-radius: 15px;
+}
+.eeeee {
+  font-size: 40px;
+  font-family: 'Bree Serif';
+  font-weight: 800;
+  color: #ffffff;
+}
+.latest-matches {
+  font-size: 40px;
+  font-family: 'Bree Serif';
+  font-weight: 800;
+  color: #ffffff;
+  align-self: flex-start;
+  margin-left: 30px;
+}
